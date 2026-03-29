@@ -1,0 +1,11 @@
+# Environments
+.venv/
+venv/
+env/
+
+# Python bytecode
+**/__pycache__/
+*.pyc
+
+# Local config
+.codex
